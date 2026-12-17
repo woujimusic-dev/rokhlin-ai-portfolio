@@ -1,0 +1,17 @@
+# Never commit credentials or runtime data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.gguf
+node_modules/
+private/
+test-state/
+.openai/
+.DS_Store
