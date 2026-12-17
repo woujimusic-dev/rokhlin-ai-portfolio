@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Андрей Рохлин. Обработка заявок, анализ продаж из Excel и поиск по документам. Три демо в браузере и калькулятор эффекта.">
+<meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' blob: https://huggingface.co https://*.huggingface.co https://*.hf.co; worker-src 'self' blob:; script-src 'self' 'wasm-unsafe-eval' blob:; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Андрей Рохлин — ИИ и автоматизация бизнеса</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"><script type="module" src="ui.mjs?v=4"></script>
+</head><body>
+<header><div class="wrap"><a class="brand" href="#top"><img src="icon.svg" width="36" height="36" alt="">Андрей Рохлин</a>
+<nav><a href="#projects">Проекты</a><a href="#roi">Эффект</a><a href="#about">Обо мне</a></nav><a class="btn hh" href="https://rokhlin-ai.woujimusic.chatgpt.site/#about" target="_blank" rel="noopener">Открыть портфолио</a></div></header>
+<main id="top"><div class="wrap hero">
+<section><div class="label"><i></i>Портфолио разработчика</div>
+<h1>Автоматизация<br>бизнеса <em>и ИИ</em></h1>
+<p>Я Андрей Рохлин. Создаю инструменты, которые разбирают заявки, находят потери в продажах и отвечают на вопросы по документам.</p>
+<a href="#projects" class="btn primary">Попробовать демо</a><a class="link second" href="#roi">Рассчитать эффект</a></section>
+<div class="art" aria-hidden="true"><canvas id="knot"></canvas></div></div>
+<section class="wrap projects" id="projects"><div class="sectionHead"><h2>Проекты</h2><span>Интерактивные демо</span></div>
+<div class="grid">
+<a class="card sky" href="#leads"><div class="picture"><img src="leads.svg" alt=""></div>
+<div class="copy"><small>Продажи · CRM</small><h3>Разбор заявок</h3><p>Из сообщения клиента в карточку сделки с приоритетом и черновиком ответа.</p><b>Открыть демо</b></div></a>
+<a class="card mint" href="#sales"><div class="picture"><img src="sales.svg" alt=""></div>
+<div class="copy"><small>Аналитика · Excel</small><h3>Аналитик продаж</h3><p>Сравнивает прибыль по месяцам и показывает, какой канал повлиял на результат.</p><b>Открыть демо</b></div></a>
+<a class="card lilac" href="#docs"><div class="picture"><img src="docs.svg" alt=""></div>
+<div class="copy"><small>Поддержка · Поиск</small><h3>База знаний</h3><p>Находит ответ на вопрос сотрудника и показывает точный фрагмент документа.</p><b>Открыть демо</b></div></a>
+</div><p class="privacy"><svg width="16" height="18" viewBox="0 0 16 18" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="12" height="9" rx="2"/><path d="M5 7V5a3 3 0 016 0v2"/></svg>Веб-демо работают без регистрации. Файлы и тексты обрабатываются в браузере и остаются на вашем устройстве.</p></section>
+<section class="wrap effect" id="roi">
+<div class="label"><i></i>Калькулятор</div><h2>Сколько даёт автоматизация?</h2>
+<p>Укажите объём задач и время в минутах на одну операцию. Время после внедрения включает проверку человеком. В примере цифры условные.</p>
+<div id="calc"></div>
+<details><summary>Как проверить расчёт</summary><p>Объём умножается на разницу во времени. Высвобождённые часы оцениваются по ставке и доле, которую удастся использовать продуктивно. Если работы стало больше, учитываются все дополнительные часы. Из эффекта за 12 месяцев вычитаются затраты на внедрение и сервисы. ROI равен годовому чистому эффекту, делённому на все расходы первого года. Свободное время не гарантирует снижения расходов на зарплату.</p></details></section>
+<section class="wrap pipeline" id="workflow"><div><div class="label"><i></i>Локальный прототип</div><h2>От заявки до сделки</h2><p>Проверил обработку учебной заявки через n8n и запись в SQLite: повтор той же заявки не создаёт вторую сделку. Это тест на локальном стенде, а не работающий публичный Telegram-бот.</p><div class="row"><a class="btn" href="#leads">Попробовать разбор заявки</a></div></div><div class="flow" aria-label="Сценарий локального теста"><b>Учебная заявка <span>Тестовое сообщение</span></b><b>n8n <span>Классификация</span></b><b>SQLite <span>Одна запись без дублей</span></b></div></section>
+<section class="wrap about" id="about"><div><h2>Обо мне</h2><a class="btn primary desktop" href="https://rokhlin-ai.woujimusic.chatgpt.site/#about" target="_blank" rel="noopener">Открыть портфолио</a></div>
+<div><p>В «Ситилинке» я вёл 300 корпоративных клиентов, в Xerox работал с прогнозами продаж и остатками. В собственном медиапроекте одновременно вёл до 20 проектов.</p>
+<p>Когда на подготовку каждого ролика приходилось повторять одни и те же действия, я собрал инструменты для монтажа и публикации. Теперь с помощью ИИ-агентов разрабатываю и тестирую продукты от прототипа до выпуска.</p>
+<p>Для 4AM Audio выпустил четыре музыкальных плагина. В CHORDY использовал Python для анализа 3 600 записей из чартов и проверял подбор аккордов на живых примерах.</p>
+<a class="btn primary mobile" href="https://rokhlin-ai.woujimusic.chatgpt.site/#about" target="_blank" rel="noopener">Открыть портфолио</a></div></section>
+</main><footer><div class="wrap"><strong>Андрей Рохлин</strong><a href="#projects">Все проекты</a></div></footer>
+<dialog id="demo" aria-labelledby="modalName"><div class="bar"><h2 id="modalName"></h2><button id="close" aria-label="Закрыть">×</button></div><div id="tool"></div></dialog>
+</body></html>
